@@ -15082,6 +15082,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||yunnmu.com^$document
 ||yuno-1031.com^$document
 ||yunoche.com^$document
+||yunth.jp^$document
 ||yuran.work^$document
 ||yurarilog.com^$document
 ||yurenikui.jp^$document
