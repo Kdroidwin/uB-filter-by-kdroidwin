@@ -2099,6 +2099,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||cetco.marinafrozen.com^$document
 ||cezardouvretoi.fr^$document
 ||cf2.top^$document
+||cf244377.cloudfree.jp^$document
 ||cf504206.cloudfree.jp^$document
 ||cf552292.cloudfree.jp^$document
 ||cf645694.cloudfree.jp^$document
@@ -4950,6 +4951,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||hitomiland.com^$document
 ||hitomilla.com^$document
 ||hitomiman-momon.net^$document
+||hitomimanga.cloudfree.jp^$document
 ||hitomimangaraw.wew.jp^$document
 ||hitomin.dis-1983.jp^$document
 ||hitomin.wpx.jp^$document
@@ -4961,6 +4963,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||hitomissav.cloudfree.jp^$document
 ||hitomissav02.com^$document
 ||hitomissav07.com^$document
+||hitomissav11.com^$document
 ||hitomlaa.cloudfree.jp^$document
 ||hitononeko.com^$document
 ||hitorisanfan.com^$document
@@ -9758,6 +9761,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||rcgvnynl.com^$document
 ||rcp-sfc.com^$document
 ||rcrc3345.com^$document
+||rdblog.jp^$document
 ||rdre.me^$document
 ||rdsbx.com^$document
 ||rdy.jp^$document
@@ -10744,6 +10748,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||soramugiblog.com^$document
 ||soranews24.com^$document
 ||sorano-mado.com^$document
+||soraraw.dokidokiraw.com^$document
 ||sorashidodoremi.com^$document
 ||soratake1107.com^$document
 ||soratobu-movie.jp^$document
