@@ -1,12 +1,3 @@
-*://antispyphone.co.jp/*
-*://doujin-log.jp/*
-*://hyottokofellatio.com/*
-*://nipponkaigi.jpn.org/*
-*://doujin-info.net/*
-*://hentaidoki.com/*
-*://doujin-ranking.com/*
-*://negishi-kazuko.jp/*
-*://sendai-miyagi-suzumenooyado.jp/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -11733,6 +11724,7 @@
 *://antispy.shop/discount/*
 *://antispy.shop/pages/*
 *://antispy.shop/products/*
+*://antispyphone.co.jp/*
 *://antmomew.com/*
 *://anturis.com/*
 *://antutu-3dbench-lite.jp.uptodown.com/*
@@ -13540,13 +13532,16 @@
 *://doujin-hiroba.com/*
 *://doujin-hive.com/*
 *://doujin-hub.net/*
+*://doujin-info.net/*
 *://doujin-library.com/*
+*://doujin-log.jp/*
 *://doujin-love.com/*
 *://doujin-mangas.com/*
 *://doujin-maturi.com/*
 *://doujin-mitsukeru.com/*
 *://doujin-ntr.com/*
 *://doujin-o.com/*
+*://doujin-ranking.com/*
 *://doujin-ranks.com/*
 *://doujin-raw.com/*
 *://doujin-select-web.com/*
@@ -15380,6 +15375,7 @@
 *://hentai.hotel3.jp/*
 *://hentai.humi.jp/*
 *://hentai.konan-connect.jp/*
+*://hentaidoki.com/*
 *://hentaidoujin.net/*
 *://hentaihitomi.com/*
 *://hentairaw.cloudfree.jp/*
@@ -15713,6 +15709,7 @@
 *://hybridmx.net/*
 *://hyena39.com/*
 *://hyogo-miryoku.com/*
+*://hyottokofellatio.com/*
 *://hyper-doujin.com/*
 *://hyper-shoyu.com/*
 *://hyuga-blog.com/*
@@ -18229,6 +18226,7 @@
 *://necrosm.com/*
 *://neggy-blog.com/*
 *://negiblo.com/*
+*://negishi-kazuko.jp/*
 *://negisoku.com/*
 *://negoto.com/*
 *://nehohaho.com/*
@@ -18424,6 +18422,7 @@
 *://ninnintrends.com/*
 *://ninnkidoujinnavnyki.com/*
 *://ninohe-shakyo.jp/*
+*://nipponkaigi.jpn.org/*
 *://nipponnowadai.com/*
 *://niratamajournal.com/*
 *://niravselection.com/*
@@ -20841,6 +20840,7 @@
 *://selenium.net.cn/*
 *://semicon-hub.tech/*
 *://senchimentarubodo.com/*
+*://sendai-miyagi-suzumenooyado.jp/*
 *://sendai-startups.org/*
 *://sensitive-changes.com/*
 *://sensitiveimages.com/*
