@@ -1,5 +1,3 @@
-*://*.antinoisephone.workers.dev/*
-*://antinoisephone.workers.dev/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -280,6 +278,7 @@
 *://*.andro.io/*
 *://*.anige-sokuhouvip.com/*
 *://*.aniru.org/*
+*://*.antinoisephone.workers.dev/*
 *://*.apk.dog/*
 *://*.apk.gold/*
 *://*.apk.markets/*
@@ -11719,6 +11718,7 @@
 *://anthology.blog/*
 *://anthonyleger.com/*
 *://antimatter-dimensions-mod.glitch.me/*
+*://antinoisephone.workers.dev/*
 *://antique-crowley-a9e.notion.site/*
 *://antispy.shop/?srsltid=*
 *://antispy.shop/blogs/news/fake-antispyphone*

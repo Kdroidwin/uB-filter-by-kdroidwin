@@ -1077,6 +1077,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||anthology.blog^$document
 ||anthonyleger.com^$document
 ||antimatter-dimensions-mod.glitch.me^$document
+||antinoisephone.workers.dev^$document
 ||antique-crowley-a9e.notion.site^$document
 ||antispy.shop/cart^$document
 ||antispy.shop/checkouts^$document
