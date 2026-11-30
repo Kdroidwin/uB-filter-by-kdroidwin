@@ -1,5 +1,3 @@
-*://shinobi-phone.jp/*
-*://*.shinobi-phone.jp/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -9230,6 +9228,7 @@
 *://*.shenzhenjia.cn/*
 *://*.shenzhenjia.net/*
 *://*.shidashi-chiba.jp/*
+*://*.shinobi-phone.jp/*
 *://*.shouhinlab.fun/*
 *://*.siwib.org/*
 *://*.sk/?*.html*
@@ -20931,6 +20930,7 @@
 *://shinmaipapa.hatenablog.com/*
 *://shinno-asobi.com/*
 *://shinnyu1-guide.com/*
+*://shinobi-phone.jp/*
 *://shinobinokuni.jp/*
 *://shinobunbun.com/*
 *://shinonomemegu.com/*
