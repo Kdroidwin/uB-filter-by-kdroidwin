@@ -6305,6 +6305,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||lalirondalla.com^$document
 ||lam911mt.home.blog^$document
 ||lamaree-wedding.jp^$document
+||lambent-halva-ce16c9.netlify.app^$document
 ||lamerkomp.ru^$document
 ||lanakila-web.com^$document
 ||lanaray-minowewe.com^$document

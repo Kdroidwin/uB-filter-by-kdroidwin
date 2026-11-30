@@ -1,4 +1,3 @@
-*://lambent-halva-ce16c9.netlify.app/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -16864,6 +16863,7 @@
 *://lalirondalla.com/*
 *://lam911mt.home.blog/*
 *://lamaree-wedding.jp/*
+*://lambent-halva-ce16c9.netlify.app/*
 *://lamerkomp.ru/*
 *://lanakila-web.com/*
 *://lanaray-minowewe.com/*
