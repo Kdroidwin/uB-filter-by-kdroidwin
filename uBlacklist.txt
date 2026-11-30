@@ -1,4 +1,3 @@
-*://kakuninn-w5doh.puratya.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -16314,6 +16313,7 @@
 *://kakakutenka-nagoya.jp/*
 *://kakegawacastle30.jp/*
 *://kakeizunotobira.denshishosekidaio.com/*
+*://kakuninn-w5doh.puratya.com/*
 *://kakusa.info/*
 *://kakutogifan.com/*
 *://kamabokoworks.jp/*

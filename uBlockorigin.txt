@@ -5743,6 +5743,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||kakakutenka-nagoya.jp^$document
 ||kakegawacastle30.jp^$document
 ||kakeizunotobira.denshishosekidaio.com^$document
+||kakuninn-w5doh.puratya.com^$document
 ||kakusa.info^$document
 ||kakutogifan.com^$document
 ||kamabokoworks.jp^$document
