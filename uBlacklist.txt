@@ -1,14 +1,3 @@
-*://kawahiroknife.com/*
-*://kanngouknife.com/*
-*://atumuryou.com/*
-*://atumuryou.topchefknives.com/*
-title/Amazon.com: Atumuryou/
-*://atumuryou-jpck.topchefknives.com/*
-title/Amazon.com.au: Atumuryou/
-*://precisionjapaneseknives.com/*
-title/Atumuryou Japanese Chef'/
-*://cutleryguy.com/*
-*://topchefknives.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -12065,6 +12054,9 @@ title/Atumuryou Japanese Chef'/
 *://atthelake.info/*
 *://attractions-music.jp/*
 *://atugifito.online/*
+*://atumuryou-jpck.topchefknives.com/*
+*://atumuryou.com/*
+*://atumuryou.topchefknives.com/*
 *://auditable.cl/*
 *://auditexpert.net/*
 *://augma.fandom.com/*
@@ -13165,6 +13157,7 @@ title/Atumuryou Japanese Chef'/
 *://cuskst9p.ganis.co.uk/*
 *://customroofingcontractors.com/*
 *://cute.bau-bau.jp/*
+*://cutleryguy.com/*
 *://cuty.jp/*
 *://cuzzell.com/*
 *://cva.unecon.ru/*
@@ -16356,6 +16349,7 @@ title/Atumuryou Japanese Chef'/
 *://kangaerunakanjiro.com/*
 *://kankokunano.jp/*
 *://kannao3939.com/*
+*://kanngouknife.com/*
 *://kanohiro.com/*
 *://kanpoucyayonchiyu.com/*
 *://kanritools.com/blog/*
@@ -16404,6 +16398,7 @@ title/Atumuryou Japanese Chef'/
 *://kavehogal.agenturasusan.sk/*
 *://kawagoe-hatsukari.jp/*
 *://kawagopro.com/*
+*://kawahiroknife.com/*
 *://kawai-yusuke.info/*
 *://kawaii-osu.com/*
 *://kawamoriexpo.jp/*
@@ -20021,6 +20016,7 @@ title/Atumuryou Japanese Chef'/
 *://preaf.jp/*
 *://preairnutr.xyz/*
 *://precious-johnnys.com/*
+*://precisionjapaneseknives.com/*
 *://precure-miracleuniverse.com/*
 *://prediksikeluaranku.com/*
 *://preferenceanimale.com/*
@@ -22063,6 +22059,7 @@ title/Atumuryou Japanese Chef'/
 *://top.manga-ganma.com/*
 *://top.vpnpro.com/*
 *://topcasinosdirectory.com/*
+*://topchefknives.com/*
 *://topfifty.uk/*
 *://topgun.ffwpu.app/*
 *://topic-lab.com/*
@@ -25670,6 +25667,9 @@ title/AdBlock Pro 広告ブロックアプリ - App Store/
 title/Adblock Browser: Fast & Secure - Apps on Google Play/
 title/Adblock Browser：/
 title/Adblock Plus - free ad blocker - /
+title/Amazon.com.au: Atumuryou/
+title/Amazon.com: Atumuryou/
+title/Atumuryou Japanese Chef'/
 title/BitComet - Download/
 title/BitComet Download/
 title/BitLord - /
