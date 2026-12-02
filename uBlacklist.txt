@@ -1,3 +1,14 @@
+*://kawahiroknife.com/*
+*://kanngouknife.com/*
+*://atumuryou.com/*
+*://atumuryou.topchefknives.com/*
+title/Amazon.com: Atumuryou/
+*://atumuryou-jpck.topchefknives.com/*
+title/Amazon.com.au: Atumuryou/
+*://precisionjapaneseknives.com/*
+title/Atumuryou Japanese Chef'/
+*://cutleryguy.com/*
+*://topchefknives.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
