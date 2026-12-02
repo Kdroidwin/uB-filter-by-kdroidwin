@@ -2936,6 +2936,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||doujin-log.jp^$document
 ||doujin-love.com^$document
 ||doujin-mangas.com^$document
+||doujin-mania.net^$document
 ||doujin-maturi.com^$document
 ||doujin-mitsukeru.com^$document
 ||doujin-ntr.com^$document
@@ -5975,6 +5976,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||kininarune.com^$document
 ||kininarunoki.com^$document
 ||kininarunomori.com^$document
+||kininarustory.hatenablog.com^$document
 ||kininaruutyousa.com^$document
 ||kinman-uranai.com^$document
 ||kino-code.com^$document
@@ -14626,6 +14628,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||x.com/mangarawrun^$document
 ||x.com/mirai_trigger^$document
 ||x.com/natsukifjngero5^$document
+||x.com/s925nipa^$document
 ||x.com/yuugafas^$document
 ||x.com/zlib_official^$document
 ||x.gd/GkVjG^$document
