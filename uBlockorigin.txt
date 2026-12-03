@@ -1,14 +1,6 @@
 ! Title: uB-filter-by-kdroidwin(uBO&AdGuard)
 ! Homepage: https://github.com/Kdroidwin/uB-filter-by-kdroidwin
 ! Expires: 2 hours (update frequency)
-||x.gd/lgwFi^$document
-||x.gd/GCo8g^$document
-||t.me/topbuds2^$document
-||antispy.shop/cdn/shop/files/bnr_migishita_1.png?v=1791264543&width=400$image
-||antispy.shop/cdn/shop/files/dr_line_bnr*$image
-||t.me/+nZyo6s23PYBhMWY9^$document
-||x.gd/V2pn2^$document
-||x.com/Guardian_HardW^$document
 *-jp.com/*.apk$document
 *click.php?key*type*age*$document
 *gad_source=*&gad_campaignid$document
@@ -1088,6 +1080,8 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||antinoisephone.workers.dev^$document
 ||antique-crowley-a9e.notion.site^$document
 ||antispy.shop/cart^$document
+||antispy.shop/cdn/shop/files/bnr_migishita_1.png?v=1791264543&width=400$image
+||antispy.shop/cdn/shop/files/dr_line_bnr*$image
 ||antispy.shop/checkouts^$document
 ||antispy.shop/collections^$document
 ||antispy.shop/discount^$document
@@ -11195,9 +11189,11 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||t-syou.jp^$document
 ||t.codebug.vip^$document
 ||t.mailinboxes.me^$document
+||t.me/+nZyo6s23PYBhMWY9^$document
 ||t.me/s/OfficialFTUApps?before=466^$document
 ||t.me/sotaproject^$document
 ||t.me/spyphone042lil$doc
+||t.me/topbuds2^$document
 ||t.spnews5.me^$document
 ||t2-3d.jp^$document
 ||t2m.io^$document
@@ -11661,6 +11657,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||top.manga-ganma.com^$document
 ||top.vpnpro.com^$document
 ||top^$document,to=~1stream.top|~adrules.top|~ambr.top|~asiaon.top|~audioforyou.top|~awavenue.top|~caitlin.top|~callmebymygender.top|~castlevania.top|~changlam10.top|~changlam11.top|~chillx.top|~corriente.top|~cpolar.top|~doubledouble.top|~edgeless.top|~galge.top|~gdtot.top|~hostingowy.top|~iboxs.top|~imxyz.top|~iwayado.toweb.top|~jp.jtube.top|~loveliveallstar.top|~magocoro.top|~maruiblog.top|~mastodon.top|~mianbeian.top|~miotele.top|~nfmirrorcdn.top|~nicenature.top|~ossme.top|~passt.top|~pdcdn1.top|~pegelinux.top|~polar.top|~pressplay.top|~qwertycxz.top|~reminder.top|~rept.hamakaze.top|~reyhub.top|~rifton.top|~rugaming.top|~saltwood.top|~shucks.top|~sobanomi-ikkanjin.top|~spoilerraw.top|~strims.top|~suiten.top|~t-satoru.top|~thedesk.top|~tokiwasushi.top|~voxel.top|~vsdb.top|~yggtorrent.top|~doujinantena.top|~www.minesweeper.top|~cqdh26.top|~mangakoma01.top|~kmansin09.top|~kiwami.top|~maguro.top|~golfgear.top|~yoshizuya.top|~kitaqhitorioya.top|~sakura-cl.top|~deen-hachinohe.top|~www.coolsymbol.top|~www.jsdelivr.top|~ja.amatorvideok.top|~ja.pornici.top|~2dfmax.top|~yokohama-shirahata.top|~zeri-m.top|~www.sayafx.top|~toweb.top|~piggparty.top|~jrac.top|~skinsalon-el.top|~www.nandemohonpotakeda.top|~www.7sense.top|~orangeline.top|~www.suiten.top|~mk-mimosa.top|~www.sowelu.top|~www.trickart.top|~mikata.top|~jpn.billxia.top|~u-sky.top|~xn--7br687a6xa056a.top|~xn--u8jxay6nn91xo2n1z1dx3ek5k.top|~www.fujisangyo.top|~www.9tsu.top|~kaien.top|~bullsailor.top|~freemagazines.top|~manhuavn.top|~aigto.top|~yoimiyalove.top|~green-office.top|~newsite.top|~www.xn--kck9c8a7d.top|~mxdj.top|~froghouse.top|~ekubo.top|~fukunoya.top|~zovo2.top|~kokugo-senka.top|~mathify.top|~duckify.top|~www.screensaver.top|~graphonline.top|~cutcut.top|~8kun.top|~www.2z2.top|~brainteaser.top|~hosts.gitcdn.top|~mcservers.top|~addressgenerator.top|~www.flamecho.top|~8kun.top|~lava.top|~laosheng.top|~toptruyen.top|~www.itrack.top|~wceui.top|~yggleak.top|~droply.top|~tsbox1.top|~tsboxby.top|~tsbox1.top|~tsbox2.top|~tsbox3.top|~tsbox4.top|~tsbox5.top|~tsbox6.top|~tsbox0.top|~gettsbox.top|~manga1000.top|~yanweb.top|~rikuramu.top|~yukapyon.top|~reien.top|~jacky.top|~genki.top|~oneminute.top|~iforest.top|~moshimobox.top|~raisuball.top|~www.kateholds.top|~www.hoshinosensei.top|~www.jumphigh.top|~gon6.top|~www.krnr.top|~r-style.top|~good-job.top|~www.mountainman.top|~fqegg.top|~www.tsuri.top|~chics.top|~s-s-k.top|~cscc-spk.top|~e-connect.top|~private-salon-shiny.top|~bag676.top|~lumbini-kashiwa.top|~mayumi.top|~www.tokei777.top|~www.reien.top|~futaba-en.top|~www.pride1yamaoka.top|~rawfree.top|~ta26.top|~xn--9ckkn.top|~hasanmap.top|~file-me.top|~tsboxapp.top|~x010x.top|~outlands.top|~tatoe.top|~asyaanimeleri.top|~mitmachim.top|~malunok.top|~netbillingbd.top|~mirabreakingbad.top|~kolabkhmer.top
+||topbuds.carrd.co^$document
 ||topcasinosdirectory.com^$document
 ||topchefknives.com^$document
 ||topfifty.uk^$document
@@ -14638,6 +14635,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||x.com/comic_checker^$document
 ||x.com/earthquakejapan^$document
 ||x.com/eromangaero^$document
+||x.com/Guardian_HardW^$document
 ||x.com/hachimitsu_aia^$document
 ||x.com/indiegogojp^$document
 ||x.com/kdroidwin15^$document
@@ -14649,7 +14647,10 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||x.com/s925nipa^$document
 ||x.com/yuugafas^$document
 ||x.com/zlib_official^$document
+||x.gd/GCo8g^$document
 ||x.gd/GkVjG^$document
+||x.gd/lgwFi^$document
+||x.gd/V2pn2^$document
 ||x11x.attractive69.com^$document
 ||x68000.q-e-d.net^$document
 ||xb*lk.pages.dev$doc
