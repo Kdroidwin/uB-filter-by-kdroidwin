@@ -6,6 +6,7 @@
 ||antispy.shop/cdn/shop/files/dr_line_bnr*$image
 ||t.me/+nZyo6s23PYBhMWY9^$document
 ||x.gd/V2pn2^$document
+||x.com/Guardian_HardW^$document
 *-jp.com/*.apk$document
 *click.php?key*type*age*$document
 *gad_source=*&gad_campaignid$document
