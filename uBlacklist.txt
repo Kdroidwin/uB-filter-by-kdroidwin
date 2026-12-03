@@ -1,4 +1,3 @@
-*://byephone.net/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -12611,6 +12610,7 @@
 *://buzzscope.net/*
 *://buzztopick.jp/*
 *://buzzwriteyear.com/*
+*://byephone.net/*
 *://byodoji.live/*
 *://byp.yongjoo.za.com/*
 *://byqz.uzvkniid.love/*
