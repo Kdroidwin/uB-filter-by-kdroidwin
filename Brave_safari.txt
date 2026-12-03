@@ -1745,6 +1745,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||blog.livedoor.jp/christmas1224^$document
 ||blog.livedoor.jp/dqnplus^$document
 ||blog.livedoor.jp/goldennews^$document
+||blog.livedoor.jp/herohiro1111^$document
 ||blog.livedoor.jp/insidears^$document
 ||blog.livedoor.jp/kinisoku^$document
 ||blog.livedoor.jp/kumakazu1207^$document

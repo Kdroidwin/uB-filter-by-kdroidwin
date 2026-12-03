@@ -1,4 +1,3 @@
-*://blog.livedoor.jp/herohiro1111/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -12369,6 +12368,7 @@
 *://blog.livedoor.jp/christmas1224/*
 *://blog.livedoor.jp/dqnplus/*
 *://blog.livedoor.jp/goldennews/*
+*://blog.livedoor.jp/herohiro1111/*
 *://blog.livedoor.jp/insidears/*
 *://blog.livedoor.jp/kinisoku*
 *://blog.livedoor.jp/kinisoku/*
