@@ -2,6 +2,10 @@
 ! Homepage: https://github.com/Kdroidwin/uB-filter-by-kdroidwin
 ! Expires: 2 hours (update frequency)
 ||x.gd/lgwFi^$document
+||antispy.shop/cdn/shop/files/bnr_migishita_1.png?v=1791264543&width=400$image
+||antispy.shop/cdn/shop/files/dr_line_bnr*$image
+||t.me/+nZyo6s23PYBhMWY9^$document
+||x.gd/V2pn2^$document
 *-jp.com/*.apk$document
 *click.php?key*type*age*$document
 *gad_source=*&gad_campaignid$document
