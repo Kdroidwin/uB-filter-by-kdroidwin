@@ -1,3 +1,6 @@
+*://twitterblock.netlify.app/*
+*://lambent-vacherin-1e8c68.netlify.app/*
+*://unrivaled-baklava-7d1f47.netlify.app/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
