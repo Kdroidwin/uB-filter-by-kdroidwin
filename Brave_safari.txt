@@ -6320,6 +6320,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||lam911mt.home.blog^$document
 ||lamaree-wedding.jp^$document
 ||lambent-halva-ce16c9.netlify.app^$document
+||lambent-vacherin-1e8c68.netlify.app^$document
 ||lamerkomp.ru^$document
 ||lanakila-web.com^$document
 ||lanaray-minowewe.com^$document
@@ -11913,6 +11914,8 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||twitter.com/zlib_official^$document
 ||twitter.nuxt.xyz^$document
 ||twitterbl*.vercel.app^
+||twitterblo*.netlify.app^$document
+||twitterblock.netlify.app^$document
 ||twitterblocktool-ops.github.io^$document
 ||twitterche*.pages.dev^$document
 ||twitterche*.pages.dev^$document
@@ -11995,6 +11998,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||unlockedapk.com^$document
 ||unlockunleashcontrol.com^$document
 ||uno-ichikara.jp^$document
+||unrivaled-baklava-7d1f47.netlify.app^$document
 ||unseenadventures.africa^$document
 ||unzen-amakusa.jp^$document
 ||uofmalumnipoker.com^$document
