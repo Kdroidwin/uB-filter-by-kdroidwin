@@ -9015,6 +9015,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||ootdctyt.com^$document
 ||op1.info^$document
 ||opc3.bandom.info^$document
+||open-media.jp^$document
 ||openai-chatgpt.jp^$document
 ||openew.app^$document
 ||openhouse-group.co.jp^$document
