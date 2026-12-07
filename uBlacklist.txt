@@ -1,6 +1,3 @@
-*://doujin-wari.com/*
-*://hitomi.hentai-rawmanga.com/*
-*://eromangaclub.cloudfree.jp/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -13565,6 +13562,7 @@
 *://doujin-share.com/*
 *://doujin-sharering.com/*
 *://doujin-sokuhou.com/*
+*://doujin-wari.com/*
 *://doujin-yakata.com/*
 *://doujin.bkrb.net/*
 *://doujin.chateaucom.jp/*
@@ -14100,6 +14098,7 @@
 *://eromanga0725i.website/*
 *://eromanga0728j.online/*
 *://eromangachan.com/*
+*://eromangaclub.cloudfree.jp/*
 *://eromangadoujin.com/*
 *://eromangagaga.wpx.jp/*
 *://eromangaizum.com/*
@@ -15540,6 +15539,7 @@
 *://hitomi-rawhentai06.com/*
 *://hitomi-vg.com/*
 *://hitomi.cloudfree.jp/*
+*://hitomi.hentai-rawmanga.com/*
 *://hitomi.median-net.jp/*
 *://hitomi.momonga-raw.com/*
 *://hitomi.raw.cfbx.jp/*

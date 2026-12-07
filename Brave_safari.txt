@@ -2960,6 +2960,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||doujin-share.com^$document
 ||doujin-sharering.com^$document
 ||doujin-sokuhou.com^$document
+||doujin-wari.com^$document
 ||doujin-yakata.com^$document
 ||doujin.bkrb.net^$document
 ||doujin.chateaucom.jp^$document
@@ -3499,6 +3500,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||eromanga0725i.website^$document
 ||eromanga0728j.online^$document
 ||eromangachan.com^$document
+||eromangaclub.cloudfree.jp^$document
 ||eromangadoujin.com^$document
 ||eromangagaga.wpx.jp^$document
 ||eromangaizum.com^$document
@@ -4955,6 +4957,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||hitomi-rawhentai06.com^$document
 ||hitomi-vg.com^$document
 ||hitomi.cloudfree.jp^$document
+||hitomi.hentai-rawmanga.com^$document
 ||hitomi.median-net.jp^$document
 ||hitomi.momonga-raw.com^$document
 ||hitomi.raw.cfbx.jp^$document
