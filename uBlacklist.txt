@@ -1,6 +1,3 @@
-*://satouharuto.com/*
-*://instrument-hyouban.net/*
-*://businesskutikomi.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -12592,6 +12589,7 @@
 *://business.ntt-east.co.jp/service/vpnwide/column/vpn_recommend_service3/index.html*
 *://business.slot42.online/*
 *://businessgiftdepot.com/*
+*://businesskutikomi.com/*
 *://businessonline.trendmicro.co.jp/*
 *://bustabitseller.com/*
 *://butai-gengo-danshi.com/*
@@ -15914,6 +15912,7 @@
 *://insta.com.in/*
 *://insta2pro.com/*
 *://instatool.nu/*
+*://instrument-hyouban.net/*
 *://int-stroy.ru/*
 *://int64.me/*
 *://intelli-bet.com/*
@@ -20774,6 +20773,7 @@
 *://satorugames55.com/*
 *://satou-haruto.com/*
 *://satoubooks.com/*
+*://satouharuto.com/*
 *://satouharutoblog.com/*
 *://satoyurulife.xyz/*
 *://satsuma-imo-blog.net/*

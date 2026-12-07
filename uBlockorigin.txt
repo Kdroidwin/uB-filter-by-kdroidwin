@@ -1969,6 +1969,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||business.ntt-east.co.jp/service/vpnwide/column/vpn_recommend_service3/index.html^$document
 ||business.slot42.online^$document
 ||businessgiftdepot.com^$document
+||businesskutikomi.com^$document
 ||businessonline.trendmicro.co.jp^$document
 ||bustabitseller.com^$document
 ||butai-gengo-danshi.com^$document
@@ -5339,6 +5340,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||insta.com.in^$document
 ||insta2pro.com^$document
 ||instatool.nu^$document
+||instrument-hyouban.net^$document
 ||int-stroy.ru^$document
 ||int64.me^$document
 ||intelli-bet.com^$document
@@ -10301,6 +10303,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||satorugames55.com^$document
 ||satou-haruto.com^$document
 ||satoubooks.com^$document
+||satouharuto.com^$document
 ||satouharutoblog.com^$document
 ||satoyurulife.xyz^$document
 ||satsuma-imo-blog.net^$document
