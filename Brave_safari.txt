@@ -2998,6 +2998,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||doujinfree.com^$document
 ||doujingamecg.com^$document
 ||doujingpt.com^$document
+||doujinhitomi.cloudfree.jp^$document
 ||doujinhook.net^$document
 ||doujinichiba.com^$document
 ||doujinkan.com^$document
@@ -6511,6 +6512,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||live-pq.cc^$document
 ||live.doneru.jp^$document
 ||livecafe-jive.com^$document
+||livech.sakura.ne.jp^$document
 ||liveinsightlab.com^$document
 ||livenews24.static.jp^$document
 ||liver.doneru.jp^$document

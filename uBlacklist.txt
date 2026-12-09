@@ -1,5 +1,3 @@
-*://doujinhitomi.cloudfree.jp/*
-*://livech.sakura.ne.jp/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -13602,6 +13600,7 @@
 *://doujinfree.com/*
 *://doujingamecg.com/*
 *://doujingpt.com/*
+*://doujinhitomi.cloudfree.jp/*
 *://doujinhook.net/*
 *://doujinichiba.com/*
 *://doujinkan.com/*
@@ -17068,6 +17067,7 @@
 *://live-pq.cc/*
 *://live.doneru.jp/*
 *://livecafe-jive.com/*
+*://livech.sakura.ne.jp/*
 *://liveinsightlab.com/*
 *://livenews24.static.jp/*
 *://liver.doneru.jp/*
