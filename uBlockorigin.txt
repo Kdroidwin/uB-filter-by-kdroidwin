@@ -1867,6 +1867,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||booktakeaway.com^$document
 ||bookwiz.me^$document
 ||boostlink.cc^$document
+||booth.pm/ja/items/6535400^$document
 ||boqxywd.art^$document
 ||border-verse.jp^$document
 ||borovena.com^$document
@@ -15110,6 +15111,8 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||yukisako.com^$document
 ||yukisako99.com^$document
 ||yukitokyo.jp^$document
+||yukkuriauto.booth.pm^$document
+||yukkuriautomationtool.com^$document
 ||yuko0125.com^$document
 ||yukoblog.net^$document
 ||yukoku-ch.com^$document

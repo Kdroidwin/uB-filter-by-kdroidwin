@@ -1,6 +1,3 @@
-*://yukkuriautomationtool.com/*
-*://yukkuriauto.booth.pm/*
-*://booth.pm/ja/items/6535400/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -12492,6 +12489,7 @@
 *://booktakeaway.com/*
 *://bookwiz.me/*
 *://boostlink.cc/*
+*://booth.pm/ja/items/6535400/*
 *://boqxywd.art/*
 *://border-verse.jp/*
 *://borovena.com/*
@@ -25441,6 +25439,8 @@
 *://yukisako.com/*
 *://yukisako99.com/*
 *://yukitokyo.jp/*
+*://yukkuriauto.booth.pm/*
+*://yukkuriautomationtool.com/*
 *://yuko0125.com/*
 *://yukoblog.net/*
 *://yukoku-ch.com/*
