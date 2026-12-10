@@ -1965,6 +1965,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||burly3qm.amisha.co.uk^$document
 ||burning-boat.net^$document
 ||burning-down.com^$document
+||burota-blog.com^$document
 ||burro.onerise.info^$document
 ||burusoku-vip.com^$document
 ||business.ntt-east.co.jp/service/vpnwide/column/vpn_recommend_service3/index.html^$document
@@ -12001,6 +12002,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||umiyuri-b.com^$document
 ||umnikizdes.ru^$document
 ||umnyd.com^$document
+||uncensored.com^$document
 ||uncensored.jp^$document
 ||unconditional777.com^$document
 ||undead-movie.jp^$document
