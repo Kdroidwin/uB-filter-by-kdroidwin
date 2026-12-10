@@ -1,4 +1,3 @@
-*://eroeronuki.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -14034,6 +14033,7 @@
 *://eroero-manga.net/*
 *://eroero.bokuto-watashi.com/*
 *://eroeroimessaim.com/*
+*://eroeronuki.com/*
 *://erof.jp/*
 *://erogamenote.com/*
 *://erogazo-teikoku.com/*

@@ -3435,6 +3435,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||eroero-manga.net^$document
 ||eroero.bokuto-watashi.com^$document
 ||eroeroimessaim.com^$document
+||eroeronuki.com^$document
 ||erof.jp^$document
 ||erogamenote.com^$document
 ||erogazo-teikoku.com^$document
