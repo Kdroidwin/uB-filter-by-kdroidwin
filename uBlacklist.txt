@@ -1,4 +1,3 @@
-*://ozeu.net/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -19697,6 +19696,7 @@
 *://oyogitai25m.net/*
 *://oz-bread.com/*
 *://ozakisagashite.jp/*
+*://ozeu.net/*
 *://ozmrvgov.com/*
 *://ozycrbx.work/*
 *://p-any.net/*

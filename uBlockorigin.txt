@@ -9179,6 +9179,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||oz-bread.com^$document
 ||ozakisagashite.jp^$document
 ||ozawaren.com^$document
+||ozeu.net^$document
 ||ozmrvgov.com^$document
 ||ozycrbx.work^$document
 ||p-any.net^$document
