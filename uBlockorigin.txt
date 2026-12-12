@@ -1,9 +1,6 @@
 ! Title: uB-filter-by-kdroidwin(uBO&AdGuard)
 ! Homepage: https://github.com/Kdroidwin/uB-filter-by-kdroidwin
 ! Expires: 2 hours (update frequency)
-||xblockc*.netlify.app^$document
-||xblockt*.netlify.app^$document
-||xblocke*.netlify.app^$document
 *-jp.com/*.apk$document
 *click.php?key*type*age*$document
 *gad_source=*&gad_campaignid$document
@@ -1626,6 +1623,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||bernd-room.com^$document
 ||berrymoca.com^$document
 ||bert-bert.com^$document
+||best-book-28b.notion.site^$document
 ||best-tax.site^$document
 ||best^$doc,to=~www.ptt.best|~sekai.best|~do-my.best|~awe-some.best|~yuigon.best|~quiz-daijin.mygame.best|~sen.best|~tsubame.payitforward.best|~iga.best|~scratch.best|~nextwave.best|~onwa-office.best|~venus.best|~ocr.best|~arrows.best|~good-life.best
 ||bestcheerstone.com^$document
@@ -5416,6 +5414,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||iroirosokuhou.com^$document
 ||iromame-beans.jp^$document
 ||ironcladalarm.com^$document
+||ironeight1028.com^$document
 ||irukateacherblog.com^$document
 ||irumakg.jp^$document
 ||isao001.com^$document
@@ -14695,7 +14694,10 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||xblock*.page.dev$document
 ||xblock*.pages.dev$doc
 ||xblock-xchecker.pages.dev^$document
+||xblockc*.netlify.app^$document
 ||xblockc*.workers.dev^
+||xblocke*.netlify.app^$document
+||xblockt*.netlify.app^$document
 ||xbof*.pages.dev$document
 ||xbof.pages.dev^$document
 ||xbuba.com^$document
