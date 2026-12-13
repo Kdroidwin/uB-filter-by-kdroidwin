@@ -1,4 +1,3 @@
-*://droiddeck.app/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -13685,6 +13684,7 @@
 *://dressy.pla-cole.wedding/*
 *://dripmoreeu.com/*
 *://drivesurje.jp/*
+*://droiddeck.app/*
 *://drollwolf.com/*
 *://droneowners.jp/*
 *://drtrade.do/*

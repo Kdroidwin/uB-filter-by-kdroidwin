@@ -3082,6 +3082,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||dressy.pla-cole.wedding^$document
 ||dripmoreeu.com^$document
 ||drivesurje.jp^$document
+||droiddeck.app^$document
 ||drollwolf.com^$document
 ||droneowners.jp^$document
 ||drtrade.do^$document
