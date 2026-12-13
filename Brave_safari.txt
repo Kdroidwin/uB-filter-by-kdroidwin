@@ -6793,6 +6793,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||mana-foot.com^$document
 ||manacomicmonster.com^$document
 ||manadia.jp^$document
+||manatonapp.com^$document
 ||mandymcdanieldesigns.com^$document
 ||manegica.jp^$document
 ||maneki-rus.ru^$document
@@ -15323,3 +15324,4 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 @@||esta.cbp.dhs.gov$document
 @@||smbc-card.com^$document
 @@||www.mcafee.com/blogs^$document
+@@||www.trendmicro.com/ja_jp/jp-security/$document

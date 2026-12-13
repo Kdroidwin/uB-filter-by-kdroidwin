@@ -6793,6 +6793,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||mana-foot.com^$document
 ||manacomicmonster.com^$document
 ||manadia.jp^$document
+||manatonapp.com^$document
 ||mandymcdanieldesigns.com^$document
 ||manegica.jp^$document
 ||maneki-rus.ru^$document

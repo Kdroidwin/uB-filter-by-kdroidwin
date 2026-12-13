@@ -1,4 +1,3 @@
-*://manatonapp.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -17344,6 +17343,7 @@
 *://mana-foot.com/*
 *://manacomicmonster.com/*
 *://manadia.jp/*
+*://manatonapp.com/*
 *://mandymcdanieldesigns.com/*
 *://manegica.jp/*
 *://maneki-rus.ru/*
