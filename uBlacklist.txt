@@ -1,4 +1,3 @@
-*://rustcord.net/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -20617,6 +20616,7 @@
 *://rush-up.co.jp/*
 *://rusonbe-son.blog/*
 *://rust-docs.redwoodjs.cn/*
+*://rustcord.net/*
 *://rutanewenleufu.cl/*
 *://ruwqrshz.digital/*
 *://rviqfclay.silvia-silaci.de/*

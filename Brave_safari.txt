@@ -10137,6 +10137,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||rush-up.co.jp^$document
 ||rusonbe-son.blog^$document
 ||rust-docs.redwoodjs.cn^$document
+||rustcord.net^$document
 ||rutanewenleufu.cl^$document
 ||ruwqrshz.digital^$document
 ||rviqfclay.silvia-silaci.de^$document
