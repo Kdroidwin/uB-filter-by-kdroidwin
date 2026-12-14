@@ -1,5 +1,3 @@
-*://hitomiraw41.cloudfree.jp/*
-*://hitomiraw43.cloudfree.jp/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -15575,6 +15573,8 @@
 *://hitomiraw-manga01.com/*
 *://hitomiraw.cloudfree.jp/*
 *://hitomiraw.com/*
+*://hitomiraw41.cloudfree.jp/*
+*://hitomiraw43.cloudfree.jp/*
 *://hitomisiri.com/*
 *://hitomissav.cloudfree.jp/*
 *://hitomissav02.com/*

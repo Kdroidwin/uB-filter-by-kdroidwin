@@ -1,8 +1,6 @@
 ! Title: uB-filter-by-kdroidwin(uBO&AdGuard)
 ! Homepage: https://github.com/Kdroidwin/uB-filter-by-kdroidwin
 ! Expires: 2 hours (update frequency)
-||hitomiraw4*.cloudfree.jp^$document
-||hitomiraw5*.cloudfree.jp^$document
 *-jp.com/*.apk$document
 *click.php?key*type*age*$document
 *gad_source=*&gad_campaignid$document
@@ -4993,6 +4991,10 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||hitomiraw-manga01.com^$document
 ||hitomiraw.cloudfree.jp^$document
 ||hitomiraw.com^$document
+||hitomiraw4*.cloudfree.jp^$document
+||hitomiraw41.cloudfree.jp^$document
+||hitomiraw43.cloudfree.jp^$document
+||hitomiraw5*.cloudfree.jp^$document
 ||hitomisiri.com^$document
 ||hitomissav.cloudfree.jp^$document
 ||hitomissav02.com^$document
