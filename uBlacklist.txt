@@ -1,6 +1,3 @@
-*://kakunin-san.com/*
-*://cero-llc.com/*
-*://redking.zettai-red.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -12724,6 +12721,7 @@
 *://cercafrasifacebook.altervista.org/*
 *://cereb-ron.com/*
 *://cerebron.com/*
+*://cero-llc.com/*
 *://certification.stg-labbase.site/*
 *://cervezahelse.com/*
 *://cetco.marinafrozen.com/*
@@ -16345,6 +16343,7 @@
 *://kakakutenka-nagoya.jp/*
 *://kakegawacastle30.jp/*
 *://kakeizunotobira.denshishosekidaio.com/*
+*://kakunin-san.com/*
 *://kakuninn-w5doh.puratya.com/*
 *://kakusa.info/*
 *://kakutogifan.com/*
@@ -20346,6 +20345,7 @@
 *://redautumn.art/*
 *://redbarnetungdom.dk/*
 *://redblade-movie.com/*
+*://redking.zettai-red.com/*
 *://redo5151.hatenablog.com/*
 *://ree-ma.com/*
 *://reeferwine.org/*
