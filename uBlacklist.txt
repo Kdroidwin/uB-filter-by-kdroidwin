@@ -1,8 +1,3 @@
-*://millida.net/*
-*://hitomiraw08.cloudfree.jp/*
-*://twostrangers.social/*
-*://himihon.com/*
-*://matomesite.click/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -15489,6 +15484,7 @@
 *://himawari-record.com/*
 *://himeji-sdgs-expo.com/*
 *://himemizu.com/*
+*://himihon.com/*
 *://himitsu-ch.com/*
 *://himmel-ellipse.com/*
 *://hina-interest.com/*
@@ -15579,6 +15575,7 @@
 *://hitomiraw-manga01.com/*
 *://hitomiraw.cloudfree.jp/*
 *://hitomiraw.com/*
+*://hitomiraw08.cloudfree.jp/*
 *://hitomiraw41.cloudfree.jp/*
 *://hitomiraw43.cloudfree.jp/*
 *://hitomisiri.com/*
@@ -17541,6 +17538,7 @@
 *://matomeplus.sakura.ne.jp/*
 *://matomeru7.com/*
 *://matomesan.jp/*
+*://matomesite.click/*
 *://matomesokuhou.tokyo/*
 *://matometanews.com/*
 *://matometatta-news.net/*
@@ -17733,6 +17731,7 @@
 *://milk-key.com/*
 *://millelog.com/*
 *://millenvpn.jp/*
+*://millida.net/*
 *://millionvlog.com/*
 *://milumilu-zakki.com/*
 *://mimc-eg.com/*
@@ -22351,6 +22350,7 @@
 *://twitterblocktool-ops.github.io/*
 *://twittertoool.github.io/*
 *://twn-rt.onelink.me/*
+*://twostrangers.social/*
 *://twr.mobi/*
 *://twtwmatome.hatenablog.com/*
 *://txp.fxisvpiw.my/*

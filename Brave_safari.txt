@@ -4902,6 +4902,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||himawari-record.com^$document
 ||himeji-sdgs-expo.com^$document
 ||himemizu.com^$document
+||himihon.com^$document
 ||himitsu-ch.com^$document
 ||himmel-ellipse.com^$document
 ||hina-interest.com^$document
@@ -4992,6 +4993,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||hitomiraw-manga01.com^$document
 ||hitomiraw.cloudfree.jp^$document
 ||hitomiraw.com^$document
+||hitomiraw08.cloudfree.jp^$document
 ||hitomiraw4*.cloudfree.jp^$document
 ||hitomiraw41.cloudfree.jp^$document
 ||hitomiraw43.cloudfree.jp^$document
@@ -6994,6 +6996,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||matomeplus.sakura.ne.jp^$document
 ||matomeru7.com^$document
 ||matomesan.jp^$document
+||matomesite.click^$document
 ||matomesokuhou.tokyo^$document
 ||matometanews.com^$document
 ||matometatta-news.net^$document
@@ -7188,6 +7191,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||milk-key.com^$document
 ||millelog.com^$document
 ||millenvpn.jp^$document
+||millida.net^$document
 ||millionvlog.com^$document
 ||milumilu-zakki.com^$document
 ||mimc-eg.com^$document
@@ -11959,6 +11963,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||twitterche*.pages.dev^$document
 ||twittertoool.github.io^$document
 ||twn-rt.onelink.me^$document
+||twostrangers.social^$document
 ||twr.mobi^$document
 ||twtwmatome.hatenablog.com^$document
 ||txp.fxisvpiw.my^$document
