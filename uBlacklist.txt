@@ -1,4 +1,3 @@
-*://main.vbarpa.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -17300,6 +17299,7 @@
 *://mail.chocolateslacabana.com/*
 *://mailorder-review.com/*
 *://maimeng.taobao.com/*
+*://main.vbarpa.com/*
 *://mainichi-tocotoco.com/*
 *://mainichigossip.com/*
 *://mainitihanairo.com/*
