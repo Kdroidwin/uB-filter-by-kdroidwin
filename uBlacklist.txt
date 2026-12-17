@@ -1,4 +1,3 @@
-*://block-z0ex.onrender.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -12354,6 +12353,7 @@
 *://blbrv08v.r.us-east-1.awstrack.me/*
 *://bleague.bl.kuroco-img.app/*
 *://blifenavi.com/*
+*://block-z0ex.onrender.com/*
 *://blockchecker.github.io/*
 *://blockusers.github.io/*
 *://blog-chiaki.com/*
