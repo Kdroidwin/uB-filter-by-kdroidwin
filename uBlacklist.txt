@@ -1,7 +1,3 @@
-*://hitomiraw16.cloudfree.jp/*
-*://hitomirawzip.cloudfree.jp/*
-*://hitomiraw33.cloudfree.jp/*
-*://secretphone.shop/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -15582,8 +15578,11 @@
 *://hitomiraw.cloudfree.jp/*
 *://hitomiraw.com/*
 *://hitomiraw08.cloudfree.jp/*
+*://hitomiraw16.cloudfree.jp/*
+*://hitomiraw33.cloudfree.jp/*
 *://hitomiraw41.cloudfree.jp/*
 *://hitomiraw43.cloudfree.jp/*
+*://hitomirawzip.cloudfree.jp/*
 *://hitomisiri.com/*
 *://hitomissav.cloudfree.jp/*
 *://hitomissav02.com/*
@@ -20865,6 +20864,7 @@
 *://secret-pick.com/*
 *://secret-taisei.com/*
 *://secretdreamlibrary.com/*
+*://secretphone.shop/*
 *://securitysoft-vpn.news.mynavi.jp/*
 *://securitysoft-vpn.news.mynavi.jp/category/vpn/*
 *://securitysoftguide.com/*

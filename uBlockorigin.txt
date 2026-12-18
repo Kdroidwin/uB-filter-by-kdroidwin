@@ -1,7 +1,6 @@
 ! Title: uB-filter-by-kdroidwin(uBO&AdGuard)
 ! Homepage: https://github.com/Kdroidwin/uB-filter-by-kdroidwin
 ! Expires: 2 hours (update frequency)
-||hitomiraw*.cloudfree.jp/kw^$document
 *-jp.com/*.apk$document
 *click.php?key*type*age*$document
 *gad_source=*&gad_campaignid$document
@@ -4995,15 +4994,19 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||hitomimangaraw.wew.jp^$document
 ||hitomin.dis-1983.jp^$document
 ||hitomin.wpx.jp^$document
+||hitomiraw*.cloudfree.jp/kw^$document
 ||hitomiraw-doujin.com^$document
 ||hitomiraw-manga01.com^$document
 ||hitomiraw.cloudfree.jp^$document
 ||hitomiraw.com^$document
 ||hitomiraw08.cloudfree.jp^$document
+||hitomiraw16.cloudfree.jp^$document
+||hitomiraw33.cloudfree.jp^$document
 ||hitomiraw4*.cloudfree.jp^$document
 ||hitomiraw41.cloudfree.jp^$document
 ||hitomiraw43.cloudfree.jp^$document
 ||hitomiraw5*.cloudfree.jp^$document
+||hitomirawzip.cloudfree.jp^$document
 ||hitomisiri.com^$document
 ||hitomissav.cloudfree.jp^$document
 ||hitomissav02.com^$document
@@ -10400,6 +10403,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||secret-pick.com^$document
 ||secret-taisei.com^$document
 ||secretdreamlibrary.com^$document
+||secretphone.shop^$document
 ||securitysoft-vpn.news.mynavi.jp/category/vpn^$document
 ||securitysoft-vpn.news.mynavi.jp^$document
 ||securitysoftguide.com^$document
