@@ -1,7 +1,6 @@
 ! Title: uB-filter-by-kdroidwin(uBO&AdGuard)
 ! Homepage: https://github.com/Kdroidwin/uB-filter-by-kdroidwin
 ! Expires: 2 hours (update frequency)
-/^https?:\/\/hitomiraw[0-9]{2}\.cloudfree\.jp\//
 *-jp.com/*.apk$document
 *click.php?key*type*age*$document
 *gad_source=*&gad_campaignid$document
@@ -59,6 +58,7 @@
 /^https?:\/\/[a-z0-9]{25,}\.[a-z0-9.-]*\.online\//$document
 /^https?:\/\/[a-z0-9]{30,}\.[a-z0-9.-]*\.su\//$document
 /^https?:\/\/[a-z0-9]{32,}\.[a-z0-9.-]*\.au\//$document
+/^https?:\/\/hitomiraw[0-9]{2}\.cloudfree\.jp\//
 /^https?:\/\/pay\.pay[^/.]*\.[^/]+/
 /^https?:\/\/videotwimgcom\.[^.]+\.net\//
 /https?:\/\/[^/]*.app\/d_[0-9]{6}(?:\/|$)/$document
@@ -1443,6 +1443,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||autoeditai.booth.pm^$document
 ||av-matome.jp^$document
 ||av.matohub.net^$document
+||av.media-fun-blog.com^$document
 ||av1.manga119.com^$document
 ||avaerocapital.com^$document
 ||avantiegypt.com^$document
@@ -5002,6 +5003,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||hitomiraw.com^$document
 ||hitomiraw08.cloudfree.jp^$document
 ||hitomiraw16.cloudfree.jp^$document
+||hitomiraw21.cloudfree.jp^$document
 ||hitomiraw33.cloudfree.jp^$document
 ||hitomiraw4*.cloudfree.jp^$document
 ||hitomiraw41.cloudfree.jp^$document
@@ -8420,6 +8422,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||note.com/marumaruikuji^$document
 ||note.com/masa_wunder^$document
 ||note.com/masasan731^$document
+||note.com/may_roma^$document
 ||note.com/mayako_room^$document
 ||note.com/mayo_maoh^$document
 ||note.com/mbbs^$document
@@ -8459,6 +8462,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||note.com/motokoku^$document
 ||note.com/mumu2212^$document
 ||note.com/murabito_kunn^$document
+||note.com/murasaki5^$document
 ||note.com/muratooo^$document
 ||note.com/muryoudouga^$document
 ||note.com/musk_music^$document
