@@ -1,4 +1,3 @@
-*://nisemono-ai.pages.dev/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -18485,6 +18484,7 @@
 *://niravselection.com/*
 *://nisablog.xsrv.jp/*
 *://nisanakadar.online/*
+*://nisemono-ai.pages.dev/*
 *://nishichibayk-dc.com/*
 *://nishinono.com/*
 *://nishizawasatoshi.com/*

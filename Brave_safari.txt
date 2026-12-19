@@ -7966,6 +7966,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||niravselection.com^$document
 ||nisablog.xsrv.jp^$document
 ||nisanakadar.online^$document
+||nisemono-ai.pages.dev^$document
 ||nishichibayk-dc.com^$document
 ||nishinono.com^$document
 ||nishizawasatoshi.com^$document
