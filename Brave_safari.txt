@@ -10609,6 +10609,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||shoppingnet.online^$document
 ||short-net.org^$document
 ||short-sleeper.or.jp^$document
+||short-video-lp.apps.grok.bot^$document
 ||short.gy^$document,domain=~fanmore4.short.gy|~fsc0.short.gy|~fanmore2.short.gy|~6y3mip4.short.gy
 ||shorta.vip^$document
 ||shortcake.carepro.co.jp^$document

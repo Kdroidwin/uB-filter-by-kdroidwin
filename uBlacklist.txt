@@ -1,4 +1,3 @@
-*://short-video-lp.apps.grok.bot/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -21065,6 +21064,7 @@
 *://shoppingnet.online/*
 *://short-net.org/*
 *://short-sleeper.or.jp/*
+*://short-video-lp.apps.grok.bot/*
 *://shorta.vip/*
 *://shortcake.carepro.co.jp/*
 *://shorturl.biz.weibo.cn/*
