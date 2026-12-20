@@ -18489,7 +18489,6 @@
 *://niravselection.com/*
 *://nisablog.xsrv.jp/*
 *://nisanakadar.online/*
-*://nisemono-ai.pages.dev/*
 *://nishichibayk-dc.com/*
 *://nishinono.com/*
 *://nishizawasatoshi.com/*
