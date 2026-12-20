@@ -595,6 +595,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||access-network.jp^$document
 ||acchan-labo.com^$document
 ||accocolorpencil99.com^$document
+||account-protonme-login-102295.weeblysite.com^$document
 ||account.antispy.shop^$document
 ||accounts.millenvpn.jp^$document
 ||accounts.recustomer.xyz^$document
@@ -2391,6 +2392,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||com/visa.co.jp$doc
 ||comaco325.com^$document
 ||comboapk.org^$document
+||come.ac^$document
 ||comedian-marriage.com^$document
 ||comfortable-life.site^$document
 ||comi-comi-attack.com^$document

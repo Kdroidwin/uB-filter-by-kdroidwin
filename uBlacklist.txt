@@ -1,5 +1,3 @@
-*://come.ac/*
-*://account-protonme-login-102295.weeblysite.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -11249,6 +11247,7 @@
 *://access-network.jp/*
 *://acchan-labo.com/*
 *://accocolorpencil99.com/*
+*://account-protonme-login-102295.weeblysite.com/*
 *://account.antispy.shop/*
 *://accounts.millenvpn.jp/*
 *://accounts.recustomer.xyz/*
@@ -12994,6 +12993,7 @@
 *://columbia-xxx.com/*
 *://comaco325.com/*
 *://comboapk.org/*
+*://come.ac/*
 *://comedian-marriage.com/*
 *://comfortable-life.site/*
 *://comi-comi-attack.com/*
