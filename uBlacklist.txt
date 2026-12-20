@@ -1,6 +1,3 @@
-*://erohitomi.ltt.jp/*
-*://hitomiraw36.cloudfree.jp/*
-*://hitomirawjp.cloudfree.jp/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -14055,6 +14052,7 @@
 *://erogrammer.com/*
 *://erogumi.net/*
 *://eroheaven.wpx.jp/*
+*://erohitomi.ltt.jp/*
 *://erohon-r18.com/*
 *://eroiai.com/*
 *://eroiblog.wpx.jp/*
@@ -15585,8 +15583,10 @@
 *://hitomiraw16.cloudfree.jp/*
 *://hitomiraw21.cloudfree.jp/*
 *://hitomiraw33.cloudfree.jp/*
+*://hitomiraw36.cloudfree.jp/*
 *://hitomiraw41.cloudfree.jp/*
 *://hitomiraw43.cloudfree.jp/*
+*://hitomirawjp.cloudfree.jp/*
 *://hitomirawzip.cloudfree.jp/*
 *://hitomisiri.com/*
 *://hitomissav.cloudfree.jp/*
