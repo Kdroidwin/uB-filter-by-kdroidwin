@@ -1,3 +1,6 @@
+*://erohitomi.ltt.jp/*
+*://hitomiraw36.cloudfree.jp/*
+*://hitomirawjp.cloudfree.jp/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
