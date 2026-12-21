@@ -3902,6 +3902,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||free-and-natural.com^$document
 ||free-ero-doujin.kk36eroero.com^$document
 ||free-erobooks.com^$document
+||free-gpt-astra.pages.dev^$document
 ||free-humanlife23.com^$document
 ||free-learn.info^$document
 ||free-manga.net^$document

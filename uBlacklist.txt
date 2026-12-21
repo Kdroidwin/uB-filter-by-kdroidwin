@@ -1,4 +1,3 @@
-*://free-gpt-astra.pages.dev/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -14490,6 +14489,7 @@
 *://free-and-natural.com/*
 *://free-ero-doujin.kk36eroero.com/*
 *://free-erobooks.com/*
+*://free-gpt-astra.pages.dev/*
 *://free-humanlife23.com/*
 *://free-learn.info/*
 *://free-manga.net/*
