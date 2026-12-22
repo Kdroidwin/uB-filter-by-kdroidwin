@@ -4403,6 +4403,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||gofile-sns.com^$document
 ||gofile.cc^$document
 ||gofile.my.canva.site^$document
+||goglecv.com^$document
 ||gogomama.net^$document
 ||gogozoromi.com^$document
 ||gogreencabs.com^$document
