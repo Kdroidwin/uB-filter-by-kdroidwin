@@ -6288,6 +6288,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||kurachan1.com^$document
 ||kurakichigelato.jp^$document
 ||kurara-blog.com^$document
+||kurasap0.co.jp^$document
 ||kurashi-hako.com^$document
 ||kurashi-info.group^$document
 ||kurashi-no.jp^$document
@@ -7508,6 +7509,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||morpheapp.software^$document
 ||morphemanager.com^$document
 ||morumoru1426.com^$document
+||moshicomics.hateblo.jp^$document
 ||moshidora.jp^$document
 ||mossashoes.com^$document
 ||mot4932.com^$document
@@ -12803,6 +12805,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||www.anycodings.com^$document
 ||www.aoimori-norin.jp^$document
 ||www.aoritsuito.com^$document
+||www.apa-av.jp^$document
 ||www.apk20.com^$document
 ||www.apk3.com^$document
 ||www.apk4fun.com^$document
