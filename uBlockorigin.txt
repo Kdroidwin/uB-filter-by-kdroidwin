@@ -3913,6 +3913,8 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||freeadblockerbrowser.com^$document
 ||freecomic.wew.jp^$document
 ||freeconsul.co.jp^$document
+||freedom-from-porn.deed.page^$document
+||freedom-from-porn.vercel.app^$document
 ||freedoor.co.jp/blog^$document
 ||freehentaitorrent.jp^$document
 ||freelife55.net^$document
@@ -9022,6 +9024,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||one-more-life.jp^$document
 ||one-search.net^$document
 ||one-step-each-day.com^$document
+||one-vv5631.com^$document
 ||one-way-life.com^$document
 ||oneby1.jp^$document
 ||onecall2ch.com^$document
