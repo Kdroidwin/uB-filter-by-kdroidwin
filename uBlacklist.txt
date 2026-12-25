@@ -1,4 +1,3 @@
-*://winrust.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -22889,6 +22888,7 @@
 *://winlator.dev/*
 *://winlator.io/*
 *://winoogov.com/*
+*://winrust.com/*
 *://wiple-service.com/column/*
 *://wisdomkeeper.livedoor.blog/*
 *://wise-media-factory.com/*

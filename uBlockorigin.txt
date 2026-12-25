@@ -12552,6 +12552,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||winlator.dev^$document
 ||winlator.io^$document
 ||winoogov.com^$document
+||winrust.com^$document
 ||wiple-service.com/column^$document
 ||wisdomkeeper.livedoor.blog^$document
 ||wise-media-factory.com^$document
