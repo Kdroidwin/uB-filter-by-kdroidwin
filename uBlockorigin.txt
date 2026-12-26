@@ -2263,6 +2263,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||chuzai-china.com^$document
 ||ciatr.jp^$document
 ||cicn-mall.com^$document
+||cicotty.com^$document
 ||cigre2025osaka.jp^$document
 ||cikarciadam.online^$document
 ||cimco-us.com^$document
@@ -5006,6 +5007,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||hitomiraw*.cloudfree.jp/kw^$document
 ||hitomiraw-doujin.com^$document
 ||hitomiraw-manga01.com^$document
+||hitomiraw-missav17.com^$document
 ||hitomiraw.cloudfree.jp^$document
 ||hitomiraw.com^$document
 ||hitomiraw08.cloudfree.jp^$document

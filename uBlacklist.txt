@@ -1,5 +1,3 @@
-*://cicotty.com/*
-*://hitomiraw-missav17.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -12872,6 +12870,7 @@
 *://chuzai-china.com/*
 *://ciatr.jp/*
 *://cicn-mall.com/*
+*://cicotty.com/*
 *://cigre2025osaka.jp/*
 *://cikarciadam.online/*
 *://cimco-us.com/*
@@ -15585,6 +15584,7 @@
 *://hitomin.wpx.jp/*
 *://hitomiraw-doujin.com/*
 *://hitomiraw-manga01.com/*
+*://hitomiraw-missav17.com/*
 *://hitomiraw.cloudfree.jp/*
 *://hitomiraw.com/*
 *://hitomiraw08.cloudfree.jp/*
