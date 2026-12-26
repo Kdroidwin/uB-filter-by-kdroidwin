@@ -4314,6 +4314,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||github.com/AnthemHorizon453^$document
 ||github.com/arsLan4k1390/Cherrygram/releases^$document
 ||github.com/bluemods$all
+||github.com/cutc77803^$document
 ||github.com/DuskMosquito^$document
 ||github.com/ElementMidgeFold26^$document
 ||github.com/hermafranciosa6375^$document

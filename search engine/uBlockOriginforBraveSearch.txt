@@ -3906,6 +3906,7 @@ search.brave.com##.snippet:has(a[href*="github.com/AbakNacchan/revanced-extended
 search.brave.com##.snippet:has(a[href*="github.com/AddnessTech"])
 search.brave.com##.snippet:has(a[href*="github.com/AnthemHorizon453"])
 search.brave.com##.snippet:has(a[href*="github.com/arsLan4k1390/Cherrygram/releases"])
+search.brave.com##.snippet:has(a[href*="github.com/cutc77803"])
 search.brave.com##.snippet:has(a[href*="github.com/DuskMosquito"])
 search.brave.com##.snippet:has(a[href*="github.com/ElementMidgeFold26"])
 search.brave.com##.snippet:has(a[href*="github.com/hermafranciosa6375"])
