@@ -1,4 +1,3 @@
-*://romihoshino.net/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -20594,6 +20593,7 @@
 *://romance-lab.jp/*
 *://romeoandrosaline.com/*
 *://romhacking.ru/*
+*://romihoshino.net/*
 *://romptn.com/*
 *://romsdroid.com/*
 *://romsns.com/*

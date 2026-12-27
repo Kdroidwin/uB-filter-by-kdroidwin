@@ -10116,6 +10116,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||romance-lab.jp^$document
 ||romeoandrosaline.com^$document
 ||romhacking.ru^$document
+||romihoshino.net^$document
 ||romptn.com^$document
 ||romsdroid.com^$document
 ||romsns.com^$document
