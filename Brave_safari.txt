@@ -10298,6 +10298,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||salecialadd.com^$document
 ||sales-copywriting.com^$document
 ||salon-ray.net^$document
+||salon.dragon-h.jp^$document
 ||salon.jp^$document
 ||salondebeautelani.com^$document
 ||salongmaryamm.online^$document

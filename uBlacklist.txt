@@ -1,4 +1,3 @@
-*://salon.dragon-h.jp/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -20765,6 +20764,7 @@
 *://salecialadd.com/*
 *://sales-copywriting.com/*
 *://salon-ray.net/*
+*://salon.dragon-h.jp/*
 *://salon.jp/*
 *://salondebeautelani.com/*
 *://salongmaryamm.online/*
