@@ -1,5 +1,3 @@
-*://go.expressvpn.com/*
-*://manga-unlock-shohag.deed.page/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -14978,6 +14976,7 @@
 *://go-japan.cn/*
 *://go-seahorses.bl.kuroco-img.app/*
 *://go.cyhsu.xyz/*
+*://go.expressvpn.com/*
 *://go.fb.me/*
 *://go.id.me/*
 *://go.onelink.me/*
@@ -17399,6 +17398,7 @@
 *://manga-style.jp/*
 *://manga-tachiyomi.com/*
 *://manga-teacher.com/*
+*://manga-unlock-shohag.deed.page/*
 *://manga-webp.com/*
 *://manga-world.me/*
 *://manga-yuki-navi.com/*
