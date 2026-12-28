@@ -1,4 +1,3 @@
-*://webnesday.co.jp/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -22834,6 +22833,7 @@
 *://webfishinggame.org/*
 *://webfree-official.com/*
 *://webku.jp/*
+*://webnesday.co.jp/*
 *://webproductionlab.pages.dev/*
 *://websites.milonic.com/*
 *://websmart.zappallas.com/*
