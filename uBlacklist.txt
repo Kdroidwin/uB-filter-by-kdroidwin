@@ -1,4 +1,3 @@
-*://refract.refract-engine.workers.dev/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -20384,6 +20383,7 @@
 *://ree-ma.com/*
 *://reeferwine.org/*
 *://refinelifekaz.com/*
+*://refract.refract-engine.workers.dev/*
 *://refrr.app/*
 *://regalaccoutre.online/*
 *://regame0628.com/*

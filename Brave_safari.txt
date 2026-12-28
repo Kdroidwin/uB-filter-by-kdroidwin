@@ -9897,6 +9897,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||ree-ma.com^$document
 ||reeferwine.org^$document
 ||refinelifekaz.com^$document
+||refract.refract-engine.workers.dev^$document
 ||refrr.app^$document
 ||regalaccoutre.online^$document
 ||regame0628.com^$document
