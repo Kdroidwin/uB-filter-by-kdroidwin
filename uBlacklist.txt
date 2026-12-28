@@ -1,3 +1,5 @@
+*://go.expressvpn.com/*
+*://manga-unlock-shohag.deed.page/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
