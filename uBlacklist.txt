@@ -1,4 +1,3 @@
-*://amasora.jp/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -11533,6 +11532,7 @@
 *://amaken.top/*
 *://amaninmega-club.com/*
 *://amanioil.com/*
+*://amasora.jp/*
 *://amaviser.com/*
 *://amberdeer6769896.com/*
 *://ameblo.jp/64152966/*

@@ -893,6 +893,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||amaken.top^$document
 ||amaninmega-club.com^$document
 ||amanioil.com^$document
+||amasora.jp^$document
 ||amaviser.com^$document
 ||amberdeer6769896.com^$document
 ||ameblo.jp/64152966^$document
