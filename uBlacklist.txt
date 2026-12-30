@@ -1,4 +1,3 @@
-*://sakenomisuukun.booth.pm/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -20742,6 +20741,7 @@
 *://sakana-banana.com/*
 *://sakatakikaku.com/*
 *://sakeno-maeda.jp/*
+*://sakenomisuukun.booth.pm/*
 *://sakerm8l.bizits.com/*
 *://sakesake.info/*
 *://saki-miru.com/*

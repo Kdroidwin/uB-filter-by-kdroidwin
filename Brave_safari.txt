@@ -10275,6 +10275,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||sakana-banana.com^$document
 ||sakatakikaku.com^$document
 ||sakeno-maeda.jp^$document
+||sakenomisuukun.booth.pm^$document
 ||sakerm8l.bizits.com^$document
 ||sakesake.info^$document
 ||saki-miru.com^$document
