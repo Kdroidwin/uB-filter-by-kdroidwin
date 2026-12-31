@@ -1,3 +1,12 @@
+*://li1.app/*
+*://www.caressemoi.com/*
+*://ameblo.jp/lightyear-s/*
+*://ria-hair.net/*
+*://kokostyle-hairandhealth.com/*
+*://www.qpee.jp/*
+*://salon-lightyear.com/*
+*://harehare-orange.com/*
+*://travelforbetter.org/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
