@@ -926,6 +926,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||ameblo.jp/komochi333^$document
 ||ameblo.jp/korona-tsunagaru^$document
 ||ameblo.jp/kusowii^$document
+||ameblo.jp/lightyear-s^$document
 ||ameblo.jp/mangarawzip^$document
 ||ameblo.jp/masasan731^$document
 ||ameblo.jp/mgmgdiet23^$document
@@ -4722,6 +4723,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||harbingerfurniture.lt^$document
 ||hard-mode.net^$document
 ||hardboiled-wieneryakisoba.jp^$document
+||harehare-orange.com^$document
 ||harehare-style.com^$document
 ||haremarublog.com^$document
 ||harikastore.online^$document
@@ -6168,6 +6170,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||kokogakininaru.com^$document
 ||kokohorenyann.com^$document
 ||kokopyon.net^$document
+||kokostyle-hairandhealth.com^$document
 ||kokoza.com^$document
 ||koku-byakunews.com^$document
 ||kokunanmonomousu.com^$document
@@ -6457,6 +6460,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||lgti.me^$document
 ||lhig2z3.neurofaszia-therapie.de^$document
 ||lhscans-raws.energin.cfd^$document
+||li1.app^$document
 ||liamsj3c.watkd.pl^$document
 ||liberalu-mania.com^$document
 ||liberaluni.com^$document
@@ -10047,6 +10051,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||rhkmpul.shop^$document
 ||rhsupplier.com^$document
 ||rhythmcreate.com^$document
+||ria-hair.net^$document
 ||riablog08.com^$document
 ||riadou.com^$document
 ||riceds68.tpcljp.com^$document
@@ -10300,6 +10305,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||sale-cartoons.hatenablog.com^$document
 ||salecialadd.com^$document
 ||sales-copywriting.com^$document
+||salon-lightyear.com^$document
 ||salon-ray.net^$document
 ||salon.dragon-h.jp^$document
 ||salon.jp^$document
@@ -11830,6 +11836,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||travel-life-magazine.com^$document
 ||travel-sokuho.com^$document
 ||travel4thesoul.com^$document
+||travelforbetter.org^$document
 ||tre-memo-go.com^$document
 ||tre-monte.com^$document
 ||treeomkjadsenejpxrx.xyz^$document
@@ -12995,6 +13002,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||www.capt-pukumaru-koukaityo.com^$document
 ||www.cardealuae.com^$document
 ||www.careercoachnick.be^$document
+||www.caressemoi.com^$document
 ||www.carrapatocultural.com^$document
 ||www.carryup.mx^$document
 ||www.casfurniture.ie^$document
@@ -14125,6 +14133,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||www.qimdcsg.cn^$document
 ||www.qjukvpc.cn^$document
 ||www.qole-oracle.jp^$document
+||www.qpee.jp^$document
 ||www.qqszz.net^$document
 ||www.qr-code-generator.com^$document
 ||www.qrcode-monkey.com^$document
@@ -14759,6 +14768,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||xblockc*.workers.dev^
 ||xblocke*.netlify.app^$document
 ||xblockt*.netlify.app^$document
+||xblok*.workers.dev^$document
 ||xbof*.pages.dev$document
 ||xbof.pages.dev^$document
 ||xbuba.com^$document
