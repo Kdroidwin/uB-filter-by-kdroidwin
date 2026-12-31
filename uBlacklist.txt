@@ -1,15 +1,3 @@
-*://www.nuskin.com/*
-*://www.nuskincsr.jp/*
-*://www.pharmanexlifepak.jp/*
-*://www.amwaylive.com/*
-*://www.ninapharm.co.jp/*
-*://www.santeage.com/*
-*://search.rakuten.co.jp/search/mall/%E3%83%8B%E3%83%8A%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%B8%E3%83%A3%E3%83%9D%E3%83%B3/*
-*://www.amazon.co.jp/%E3%83%8B%E3%83%8A%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0/s?k=%E3%83%8B%E3%83%8A%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0*
-*://shopping.yahoo.co.jp/category/1/59787/brand/*
-*://www.passlock.app/*
-*://dragonhosoi.com/*
-*://newsjap.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -13683,6 +13671,7 @@
 *://dragon-quest.me/*
 *://dragon-risinghigh2024.com/*
 *://dragongame.jp/*
+*://dragonhosoi.com/*
 *://drama-morningfun.com/*
 *://drama-reel.com/*
 *://dramabase-inc.com/*
@@ -18434,6 +18423,7 @@
 *://newsfantv.com/*
 *://newshaps.com/*
 *://newsinfomation.net/*
+*://newsjap.com/*
 *://newslabo.inf
 *://newslabo.info/*
 *://newsletter.umino-ai.com/*
@@ -20897,6 +20887,7 @@
 *://search.google.sky4k.top/*
 *://search.rakuten.co.jp/search/mall/%E3%82%A6%E3%82%A4%E3%83%AB%E3%82%B9%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC/*
 *://search.rakuten.co.jp/search/mall/%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%B3/*
+*://search.rakuten.co.jp/search/mall/%E3%83%8B%E3%83%8A%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%B8%E3%83%A3%E3%83%9D%E3%83%B3/*
 *://search.rakuten.co.jp/search/mall/%E3%83%AC%E3%83%97%E3%83%AD%E3%83%8A%E3%82%A4%E3%82%B6%E3%83%BC+4d+%E5%85%AC%E5%BC%8F/*
 *://search.rakuten.co.jp/search/mall/IOBit/*
 *://searcher.s--line.co.jp/*
@@ -21102,6 +21093,7 @@
 *://shopping.tbs.co.jp/*
 *://shopping.yahoo.co.jp/category/1/19247/*
 *://shopping.yahoo.co.jp/category/1/29101/brand/*
+*://shopping.yahoo.co.jp/category/1/59787/brand/*
 *://shoppingnet.online/*
 *://short-net.org/*
 *://short-sleeper.or.jp/*
@@ -23131,6 +23123,7 @@
 *://www.amazon.bygg199.top/*
 *://www.amazon.co.jp/%E3%80%90%E8%87%AA%E5%8B%95%E6%9B%B4%E6%96%B0%E7%89%88%E3%80%91%E3%80%90%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E5%85%AC%E5%BC%8F%E3%80%91%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BD%E3%83%95%E3%83%88-%E3%82%A6%E3%82%A4%E3%83%AB%E3%82%B9%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC-Android%E5%AF%BE%E5%BF%9C%E3%80%90PC-%E3%82%B9%E3%83%9E%E3%83%9B%E5%AF%BE%E5%BF%9C%E3%80%91-%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3/*
 *://www.amazon.co.jp/%E3%83%81%E3%83%A3%E3%81%A3%E3%81%BD%E3%81%84-JP18BK-%E3%83%81%E3%83%A3%E3%81%A3%E3%81%BD%E3%81%84%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC/dp/B0FR8LHL36
+*://www.amazon.co.jp/%E3%83%8B%E3%83%8A%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0/s?k=%E3%83%8B%E3%83%8A%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0*
 *://www.amazon.co.jp/Norton-%E3%80%90Amazon-co-jp*
 *://www.amazon.co.jp/PC%E3%82%BD%E3%83%95%E3%83%88-iObit/*
 *://www.amazon.co.jp/dp/B0FR8LHL36*
@@ -23142,6 +23135,7 @@
 *://www.amiotsuka.com/*
 *://www.amjad.xyz/*
 *://www.amourinteriors.in/*
+*://www.amwaylive.com/*
 *://www.analytiqs.io/*
 *://www.andalyfe-cbd.jp/*
 *://www.andbeans.jp/*
@@ -24332,6 +24326,7 @@
 *://www.nightlibletter.com/*
 *://www.nijigen-mazoblog.com/*
 *://www.niksonline.com/*
+*://www.ninapharm.co.jp/*
 *://www.nishino-it-office.com/*
 *://www.nishinomiya-city.jp/*
 *://www.nitrokey.com/*
@@ -24350,6 +24345,8 @@
 *://www.nuddlifetokyo.com/*
 *://www.nukistream.com/*
 *://www.nuplas-uae.com/*
+*://www.nuskin.com/*
+*://www.nuskincsr.jp/*
 *://www.nyaa.eu/*
 *://www.nyc-guitars.com/*
 *://www.ocgracefulsmiles.com/*
@@ -24400,6 +24397,7 @@
 *://www.parallels.cn/*
 *://www.partnershare.cn/*
 *://www.pasakos.org/*
+*://www.passlock.app/*
 *://www.patchgang.com/*
 *://www.path-pioneer.com/*
 *://www.path2skills.com/*
@@ -24418,6 +24416,7 @@
 *://www.pgauhhz.cn/*
 *://www.pgyer.com/*
 *://www.pharmacistagent.com/*
+*://www.pharmanexlifepak.jp/*
 *://www.phatmansafterschool.com/*
 *://www.phoenixresidences-okp.com/*
 *://www.phonecasejapanshop.com/*
@@ -24613,6 +24612,7 @@
 *://www.sanqasst.info/*
 *://www.sanspo.com/article/20240723-VEGX4L3HHJOP3CWOBOTAWMWYVM/*
 *://www.santamaria-hotel.com/*
+*://www.santeage.com/*
 *://www.santodomingovalparaiso.cl/*
 *://www.sanwo.me/*
 *://www.sanyo-heights.jp/*
