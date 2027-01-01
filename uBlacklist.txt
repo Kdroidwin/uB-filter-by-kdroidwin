@@ -1,4 +1,3 @@
-*://setiog.com/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -20959,6 +20958,7 @@
 *://seshiminblog.com/*
 *://sesses.info/*
 *://sessioncam.jp/*
+*://setiog.com/*
 *://settlersportal.com/*
 *://seu.gwcbpgnp.shop/*
 *://seven-knives.online/*
