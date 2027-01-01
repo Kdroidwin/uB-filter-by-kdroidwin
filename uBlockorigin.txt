@@ -8759,6 +8759,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||note.com/webcommu_sub^$document
 ||note.com/wise_liger7796^$document
 ||note.com/wise_moose8648^$document
+||note.com/wise_teto775^$document
 ||note.com/workwithai^$document
 ||note.com/writer_syota^$document
 ||note.com/xminami^$document
@@ -10589,6 +10590,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||shiraberukininaru.com^$document
 ||shirashiratama-blog.com^$document
 ||shirashiru.com^$document
+||shirasupark.base.shop^$document
 ||shiratorimonogatari.jp^$document
 ||shiro-av.com^$document
 ||shiro-mi.com^$document
@@ -11934,6 +11936,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||try-manga.manga-ganma.com^$document
 ||try2explore.com^$document
 ||tsubakitaste.com^$document
+||tsuhan-tora.com^$document
 ||tsuioku.jp^$document
 ||tsuisoku.com^$document
 ||tsuji-papa.com^$document

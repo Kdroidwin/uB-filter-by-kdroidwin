@@ -1,6 +1,3 @@
-*://note.com/wise_teto775/*
-*://tsuhan-tora.com/*
-*://shirasupark.base.shop/*
 *://*.000webhostapp.com/*
 *://*.16892.net/*
 *://*.2d-adb.com/*
@@ -19283,6 +19280,7 @@
 *://note.com/webcommu_sub/*
 *://note.com/wise_liger7796/*
 *://note.com/wise_moose8648/*
+*://note.com/wise_teto775/*
 *://note.com/workwithai/*
 *://note.com/writer_syota/*
 *://note.com/xminami/*
@@ -21049,6 +21047,7 @@
 *://shiraberukininaru.com/*
 *://shirashiratama-blog.com/*
 *://shirashiru.com/*
+*://shirasupark.base.shop/*
 *://shiratorimonogatari.jp/*
 *://shiro-av.com/*
 *://shiro-mi.com/*
@@ -22327,6 +22326,7 @@
 *://trx-mkt.com/*
 *://try-manga.manga-ganma.com/*
 *://tsubakitaste.com/*
+*://tsuhan-tora.com/*
 *://tsuioku.jp/*
 *://tsuisoku.com/*
 *://tsuji-papa.com/*
