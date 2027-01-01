@@ -10996,6 +10996,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||sprunkisinner.cc^$document
 ||sputnikglobe.com^$document
 ||sputniknews.jp^$document
+||sq-link.com^$document
 ||sqlite.in^$document
 ||squallchannel.com^$document
 ||squashsite.world^$document
