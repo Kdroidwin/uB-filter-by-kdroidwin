@@ -2550,6 +2550,7 @@ ziperto.com##button[style*="background-color: rgb(0, 191, 230)"]
 ||cruiseloyal.com^$document
 ||crurkin.info^$document
 ||crx7601.com^$document
+||cryptohouse.jp/users/lygi14dg8h^$document
 ||crystal-seian.co.jp^$document
 ||cs60life.com^$document
 ||csgobetting.jp^$document
